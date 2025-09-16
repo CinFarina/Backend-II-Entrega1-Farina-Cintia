@@ -1,8 +1,6 @@
-// models/Cart.js
 const mongoose = require('mongoose');
 
 const cartSchema = new mongoose.Schema({
-  // Puedes dejarlo vacío por ahora o agregar campos para futuras entregas
   products: {
     type: [
       {

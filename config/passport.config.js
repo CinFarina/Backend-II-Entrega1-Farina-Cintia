@@ -1,4 +1,3 @@
-// config/passport.config.js
 const passport = require('passport');
 const jwt = require('passport-jwt');
 const JWTStrategy = jwt.Strategy;
@@ -18,7 +17,7 @@ const initializePassport = () => {
             return token;
           },
         ]),
-        secretOrKey: 'CoderhouseSecret', // ¡Usar variable de entorno! 
+        secretOrKey: 'CoderhouseSecret', 
       },
       async (jwt_payload, done) => {
         try {

@@ -1,4 +1,3 @@
-// models/User.js
 const mongoose = require('mongoose');
 const bcrypt = require('bcrypt');
 
@@ -8,7 +7,6 @@ const userSchema = new mongoose.Schema({
   email: { type: String, required: true, unique: true },
   age: { type: Number, required: true },
   password: { type: String, required: true },
-  // Aquí se crea la relación con la colección 'carts'
   cart: { type: mongoose.Schema.Types.ObjectId, ref: 'carts' }, 
   role: { type: String, default: 'user' },
 });

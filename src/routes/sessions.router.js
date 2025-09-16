@@ -1,16 +1,11 @@
-// /src/routes/sessions.router.js
 const { Router } = require('express');
-// Corregido: Sube dos niveles (../../) para llegar a la raíz del proyecto
 const User = require('../../models/User');  
-// Corregido: Sube dos niveles (../../) para llegar a la raíz del proyecto
 const Cart = require('../../models/Cart');  
 const bcrypt = require('bcrypt');
 const jwt = require('jsonwebtoken');
 const passport = require('passport');
 
 const router = Router();
-
-// ... (El resto de tu código de router permanece igual)
 
 router.post('/register', async (req, res) => {
   try {
